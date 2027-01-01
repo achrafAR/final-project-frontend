@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# Rafting Lebanon: Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A website for booking rafting trips in Lebanon. Visitors can browse the offers, see the gallery, read and leave reviews, add trips to their booking, and get a confirmation email when an order is confirmed.
 
-## Available Scripts
+Backend API: [final-project-training-backend](https://github.com/achrafAR/final-project-training-backend)
 
-In the project directory, you can run:
+## Pages
 
-### `npm start`
+| Page | What you can do |
+| --- | --- |
+| Home | see the welcome section, popular activities, videos and reviews |
+| Offers | browse all rafting offers |
+| Offer details | see one offer and add it to your booking |
+| My booking | review your booked trips and confirm the order |
+| Gallery | browse photos from past trips |
+| About us | read about the team, mission and values |
+| Contact us | send a message through the contact form |
+| Login / Sign up | create an account and log in |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React** with **React Router**
+- **Axios** to call the backend API
+- **EmailJS** for the contact form and the order confirmation email
+- **Swiper** and **React Slick** for the image carousels
+- **Font Awesome** and **React Icons**
 
-### `npm test`
+## Run it locally
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+npm start
+```
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The site opens on `http://localhost:3000`. It reads its content from the backend API at `raftinglb.onrender.com`. To use a backend running on your own computer, replace that address in the code with `http://localhost:5000`.
