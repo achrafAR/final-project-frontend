@@ -22,7 +22,7 @@ Backend API: [final-project-training-backend](https://github.com/achrafAR/final-
 - **React** with **React Router**
 - **Axios** to call the backend API
 - **EmailJS** for the contact form and the order confirmation email
-- **Swiper** and **React Slick** for the image carousels
+- **React Slick** for the image carousels
 - **Font Awesome** and **React Icons**
 
 ## Run it locally
